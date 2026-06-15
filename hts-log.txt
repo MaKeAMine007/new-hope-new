@@ -1,0 +1,48 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 15 Jun 2026 14:31:38 at https://kitpro.site/physio/?storefront=envato-elements +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://kitpro.site/physio/?storefront=envato-elements -O1 "C:\Users\Tushar\OneDrive\Desktop\demo\doctor" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+14:32:30	Error: 	"Method Not Allowed" (405) at link https://kitpro.site/physio/xmlrpc.php (from https://kitpro.site/physio/?storefront=envato-elements)
+14:32:30	Error: 	"Bad Request" (400) at link https://kitpro.site/physio/wp-admin/admin-ajax.php (from https://kitpro.site/physio/?storefront=envato-elements)
+14:33:49	Error: 	"Not Found" (404) at link kitpro.site/physio/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/plugins/the-plus-addons-for-elementor-page-builder/assets/images/info-box/hexagon-shape.svg (from kitpro.site/physio/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/main/number-counter/plus-nc.css?ver=1771126368)
+14:33:49	Error: 	"Not Found" (404) at link kitpro.site/physio/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/plugins/the-plus-addons-for-elementor-page-builder/assets/images/info-box/pentagon-shape.svg (from kitpro.site/physio/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/main/number-counter/plus-nc.css?ver=1771126368)
+14:33:49	Error: 	"Not Found" (404) at link kitpro.site/physio/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/plugins/the-plus-addons-for-elementor-page-builder/assets/images/info-box/square-rotate.svg (from kitpro.site/physio/wp-content/plugins/the-plus-addons-for-elementor-page-builder/assets/css/main/number-counter/plus-nc.css?ver=1771126368)
+14:33:51	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=8
+14:33:51	Warning: 	File has moved from https://kitpro.site/physio/?p=8 to https://kitpro.site/physio/template-kit/home/
+14:33:51	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=301
+14:33:51	Warning: 	File has moved from https://kitpro.site/physio/?p=301 to https://kitpro.site/physio/template-kit/about-us/
+14:33:51	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=405
+14:33:51	Warning: 	File has moved from https://kitpro.site/physio/?p=405 to https://kitpro.site/physio/template-kit/therapist/
+14:33:51	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=420
+14:33:51	Warning: 	File has moved from https://kitpro.site/physio/?p=420 to https://kitpro.site/physio/template-kit/services/
+14:33:51	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=437
+14:33:51	Warning: 	File has moved from https://kitpro.site/physio/?p=437 to https://kitpro.site/physio/template-kit/appointment/
+14:33:51	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=445
+14:33:51	Warning: 	File has moved from https://kitpro.site/physio/?p=445 to https://kitpro.site/physio/template-kit/testimonial/
+14:33:52	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=457
+14:33:52	Warning: 	File has moved from https://kitpro.site/physio/?p=457 to https://kitpro.site/physio/template-kit/faq/
+14:33:52	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=468
+14:33:52	Warning: 	File has moved from https://kitpro.site/physio/?p=468 to https://kitpro.site/physio/template-kit/blog/
+14:33:57	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=545
+14:33:57	Warning: 	File has moved from https://kitpro.site/physio/?p=545 to https://kitpro.site/physio/template-kit/404/
+14:33:57	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=479
+14:33:57	Warning: 	File has moved from https://kitpro.site/physio/?p=479 to https://kitpro.site/physio/template-kit/contact-us/
+14:33:57	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=140
+14:33:57	Warning: 	File has moved from https://kitpro.site/physio/?p=140 to https://kitpro.site/physio/2025/11/23/how-physiotherapy-improves-life/
+14:33:57	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=138
+14:33:57	Warning: 	File has moved from https://kitpro.site/physio/?p=138 to https://kitpro.site/physio/2025/11/23/boost-recovery-with-physio/
+14:33:57	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=136
+14:33:57	Warning: 	File has moved from https://kitpro.site/physio/?p=136 to https://kitpro.site/physio/2025/11/23/physiotherapy-for-everyday-pain/
+14:33:58	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=133
+14:33:58	Warning: 	File has moved from https://kitpro.site/physio/?p=133 to https://kitpro.site/physio/2025/11/23/why-your-body-needs-physio/
+14:33:58	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=130
+14:33:58	Warning: 	File has moved from https://kitpro.site/physio/?p=130 to https://kitpro.site/physio/2025/11/23/healing-through-movement/
+14:33:58	Warning: 	Moved Permanently for https://kitpro.site/physio/?p=127
+14:33:58	Warning: 	File has moved from https://kitpro.site/physio/?p=127 to https://kitpro.site/physio/2025/11/23/the-power-of-physiotherapy/
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 20 seconds : 353 links scanned, 331 files written (21516198 bytes overall) [11850662 bytes received at 84647 bytes/sec], 13140283 bytes transferred using HTTP compression in 242 files, ratio 25%, 11.7 requests per connection
+(5 errors, 32 warnings, 0 messages)
